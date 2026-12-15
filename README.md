@@ -147,13 +147,13 @@ MIT
 
 | | |
 |---|---|
-| **Date** | 2026-12-11 |
+| **Date** | 2026-12-15 |
 | **Funds Tracked** | 39 |
-| **Median Discount** | -8.79% |
+| **Median Discount** | -8.73% |
 | **At Discount** | 38 (97%) |
 | **Deep Discount (≤-8%)** | 25 |
-| **CONSIDER** | 6 |
-| **IGNORE** | 33 |
+| **CONSIDER** | 9 |
+| **IGNORE** | 30 |
 
 > ⚠️ 12 fund(s) have NAV data older than 45 days.
 
@@ -161,9 +161,9 @@ MIT
 
 | Range | Distribution |
 |-------|-------------|
-|         < -10% | ███████████ 11 |
+|         < -10% | █████████████ 13 |
 |    -10% to -6% | ███████████████████ 19 |
-|     -6% to -4% | ███████ 7 |
+|     -6% to -4% | █████ 5 |
 |      -4% to 0% | █ 1 |
 |           ≥ 0% | █ 1 |
 
@@ -171,18 +171,21 @@ MIT
 
 | # | Symbol | Name | Discount | NAV | LTP | Maturity | Liquidity | Streak | NAV Δ | Score | Trend |
 |---|--------|------|----------|-----|-----|----------|-----------|--------|-------|-------|-------|
-| 1 | **SLCF** | Sanima Large Cap Fun | -8.73% | 10.19 | 9.30 | 1.2y | medium | 2d | 0.89% | 64.4 | → |
-| 2 | **SEF** | Siddhartha Equity Fu | -5.55% | 10.82 | 10.22 | 0.9y | high | 1d | 0.37% | 63.3 | ↑ |
-| 3 | **PSF** | Prabhu Select Fund | -6.45% | 12.56 | 11.75 | 1.5y | high | 5d | 1.29% | 55.4 | ↓ |
-| 4 | **NICGF2** | NIC Asia Growth Fund | -9.83% | 9.87 | 8.90 | 4.0y | medium | 1d | -2.18% | 47.5 | ↓ |
-| 5 | **NICSF** | NIC Asia Select-30 | -9.76% | 9.43 | 8.51 | 1.6y | medium | 2d | -0.74% | 46.4 | ↓ |
-| 6 | **NICFC** | NIC Asia Flexi Cap F | -8.75% | 9.94 | 9.07 | 2.5y | medium | 2d | -1.29% | 43.1 | ↓ |
+| 1 | **SLCF** | Sanima Large Cap Fun | -7.65% | 10.19 | 9.41 | 1.2y | high | 3d | 0.89% | 69.7 | ↑ |
+| 2 | **RMF1** | RBB Mutual Fund 1 | -10.47% | 10.22 | 9.15 | 1.6y | medium | 1d | 0.10% | 64.2 | → |
+| 3 | **SIGS2** | Siddhartha Investmen | -5.70% | 10.70 | 10.09 | 2.7y | high | 1d | 0.47% | 61.9 | ↑ |
+| 4 | **SEF** | Siddhartha Equity Fu | -6.65% | 10.82 | 10.10 | 0.9y | high | 2d | 0.37% | 58.3 | → |
+| 5 | **PSF** | Prabhu Select Fund | -7.01% | 12.56 | 11.68 | 1.5y | high | 6d | 1.29% | 58.2 | → |
+| 6 | **NICFC** | NIC Asia Flexi Cap F | -9.46% | 9.94 | 9.00 | 2.5y | medium | 3d | -1.29% | 53.0 | → |
+| 7 | **NICBF** | NIC ASIA Balanced Fu | -8.69% | 10.01 | 9.14 | 2.7y | high | 1d | -0.99% | 51.3 | ↓ |
+| 8 | **NICSF** | NIC Asia Select-30 | -8.48% | 9.43 | 8.63 | 1.6y | high | 3d | -0.74% | 47.0 | ↓ |
+| 9 | **NICGF2** | NIC Asia Growth Fund | -11.35% | 9.87 | 8.75 | 3.9y | medium | 2d | -2.18% | 46.4 | ↓ |
 
 ### Top Picks by Composite Score
 
-- **SLCF** (Sanima Large Cap Fund): -8.73% discount, score 64.4
-- **SEF** (Siddhartha Equity Fund): -5.55% discount, score 63.3
-- **PSF** (Prabhu Select Fund): -6.45% discount, score 55.4
+- **SLCF** (Sanima Large Cap Fund): -7.65% discount, score 69.7
+- **RMF1** (RBB Mutual Fund 1): -10.47% discount, score 64.2
+- **SIGS2** (Siddhartha Investment Growth Scheme-2): -5.70% discount, score 61.9
 
 ### Interpretation
 
@@ -190,9 +193,9 @@ CONSIDER = discount ≤ -4% AND liquidity ≠ low AND maturity ≤ 4 years. Fund
 
 ### Data Status
 
-- Latest price data: 2026-12-11
-- NAV data age: median 29 days
-- History depth: 175 trading day(s)
+- Latest price data: 2026-12-15
+- NAV data age: median 30 days
+- History depth: 176 trading day(s)
 - Full report: [reports/latest_rankings.md](reports/latest_rankings.md)
 - Metrics CSV: [reports/metrics_table.csv](reports/metrics_table.csv)
 

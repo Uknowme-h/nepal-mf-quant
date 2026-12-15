@@ -1,40 +1,40 @@
 date,symbol,nav,ltp,discount_pct,volume,years_to_maturity,days_to_maturity,valuation_bucket,liquidity_bucket,decision_flag,ignore_reasons,composite_score,priority_rank,discount_trend,risk_flag,nav_return_1m
-2026-12-11,LVF2,11.41,9.2,-19.37,1200,6.73,2458,deep_discount,medium,IGNORE,maturity:6.7y,66.73,,narrowing,,-1.93
-2026-12-11,SFEF,11.43,9.3,-18.64,1200,5.18,1889,deep_discount,medium,IGNORE,maturity:5.2y,70.19,,narrowing,,-4.1
-2026-12-11,SBCF,11.34,9.4,-17.11,16200,4.29,1566,deep_discount,high,IGNORE,maturity:4.3y,72.05,,narrowing,high_vol,-1.94
-2026-12-11,LUK,11.66,9.7,-16.81,0,3.68,1342,deep_discount,low,IGNORE,liquidity:low,65.64,,narrowing,,-1.17
-2026-12-11,SFMF,11.3,9.51,-15.84,0,2.9,1059,deep_discount,low,IGNORE,liquidity:low,51.15,,widening,,-2.04
-2026-12-11,RMF2,10.47,9.22,-11.94,100,6.45,2353,deep_discount,low,IGNORE,liquidity:low; maturity:6.5y,51.09,,widening,,0.58
-2026-12-11,RBBF40,10.22,9.05,-11.45,800,10.93,3989,deep_discount,medium,IGNORE,maturity:10.9y,43.85,,widening,high_vol,0.49
-2026-12-11,GSY,10.23,9.1,-11.05,1900,8.07,2944,deep_discount,medium,IGNORE,maturity:8.1y,54.62,,widening,,0.49
-2026-12-11,KSY,10.08,9.0,-10.71,330,7.27,2655,deep_discount,medium,IGNORE,maturity:7.3y,46.67,,widening,,-0.1
-2026-12-11,RMF1,10.22,9.16,-10.37,0,1.62,590,deep_discount,low,IGNORE,liquidity:low,51.79,,widening,high_vol,0.1
-2026-12-11,NIBSF2,9.86,8.86,-10.14,650,4.47,1630,deep_discount,medium,IGNORE,maturity:4.5y,53.85,,widening,high_vol,0.1
-2026-12-11,MNMF1,10.14,9.13,-9.96,25210,8.03,2930,deep_discount,high,IGNORE,maturity:8.0y,56.03,,widening,,0.4
-2026-12-11,NIBLGF,10.02,9.05,-9.68,150000,6.11,2229,deep_discount,high,IGNORE,maturity:6.1y,54.74,,stable,high_vol,-0.3
-2026-12-11,GBIMESY2,10.26,9.31,-9.26,700,8.61,3141,deep_discount,medium,IGNORE,maturity:8.6y,42.88,,widening,,0.88
-2026-12-11,SAGF,10.18,9.25,-9.14,100,6.97,2543,deep_discount,low,IGNORE,liquidity:low; maturity:7.0y,49.17,,stable,,0.39
-2026-12-11,MBLEF,10.39,9.47,-8.85,700,10.3,3759,deep_discount,medium,IGNORE,maturity:10.3y,50.96,,stable,,0.78
-2026-12-11,NBF3,9.95,9.07,-8.84,2300,4.79,1747,deep_discount,medium,IGNORE,maturity:4.8y,48.59,,widening,,-0.6
-2026-12-11,NICBF,10.01,9.13,-8.79,0,2.71,990,deep_discount,low,IGNORE,liquidity:low,43.59,,widening,,-0.99
-2026-12-11,C30MF,10.07,9.2,-8.64,200,6.43,2346,deep_discount,medium,IGNORE,maturity:6.4y,42.24,,widening,,0.6
-2026-12-11,NMBHF2,10.09,9.25,-8.33,1200,8.22,3000,deep_discount,medium,IGNORE,maturity:8.2y,49.42,,stable,,1.71
-2026-12-11,NIBLSTF,9.56,8.79,-8.05,50300,9.16,3345,deep_discount,high,IGNORE,maturity:9.2y,46.15,,narrowing,high_vol,-0.21
-2026-12-11,RSY,10.51,9.68,-7.9,2900,8.39,3064,moderate_discount,medium,IGNORE,maturity:8.4y,39.74,,widening,,-0.1
-2026-12-11,KEF,10.41,9.64,-7.4,20300,4.27,1558,moderate_discount,high,IGNORE,maturity:4.3y,43.85,,widening,,0.1
-2026-12-11,NBF2,9.73,9.06,-6.89,0,2.47,902,moderate_discount,low,IGNORE,liquidity:low,37.82,,widening,,-0.51
-2026-12-11,KDBY,11.19,10.45,-6.61,1200,5.62,2053,moderate_discount,medium,IGNORE,maturity:5.6y,45.32,,stable,,0.09
-2026-12-11,SIGS2,10.7,10.1,-5.61,0,2.71,989,moderate_discount,low,IGNORE,liquidity:low,53.33,,narrowing,,0.47
-2026-12-11,MMF1,9.74,9.2,-5.54,11790,4.75,1732,moderate_discount,high,IGNORE,maturity:4.8y,49.23,,narrowing,high_vol,0.0
-2026-12-11,SIGS3,11.08,10.49,-5.32,500,6.39,2332,moderate_discount,medium,IGNORE,maturity:6.4y,36.67,,widening,,0.82
-2026-12-11,NSIF2,10.75,10.2,-5.12,0,5.73,2091,moderate_discount,low,IGNORE,liquidity:low; maturity:5.7y,45.0,,narrowing,,2.09
-2026-12-11,HLICF,8.63,8.2,-4.98,57400,8.77,3200,moderate_discount,high,IGNORE,maturity:8.8y,24.74,,widening,high_vol,0.0
-2026-12-11,PRSF,13.52,12.88,-4.73,10200,5.26,1920,moderate_discount,medium,IGNORE,maturity:5.3y,48.59,,stable,,0.67
-2026-12-11,GIBF1,10.73,10.7,-0.28,11910,5.63,2056,small_discount,high,IGNORE,valuation:small_discount; maturity:5.6y,52.31,,narrowing,,0.47
-2026-12-11,H8020,11.14,11.5,3.23,9654,6.81,2486,premium,medium,IGNORE,valuation:premium; maturity:6.8y,36.92,,stable,,0.09
-2026-12-11,NICGF2,9.87,8.9,-9.83,200,3.95,1440,deep_discount,medium,CONSIDER,,47.5,4.0,widening,high_vol,-2.18
-2026-12-11,NICSF,9.43,8.51,-9.76,1400,1.57,572,deep_discount,medium,CONSIDER,,46.41,5.0,widening,high_vol,-0.74
-2026-12-11,NICFC,9.94,9.07,-8.75,1000,2.51,917,deep_discount,medium,CONSIDER,,43.08,6.0,widening,,-1.29
-2026-12-11,SLCF,10.19,9.3,-8.73,5700,1.2,439,deep_discount,medium,CONSIDER,,64.36,1.0,stable,,0.89
-2026-12-11,PSF,12.56,11.75,-6.45,15350,1.53,558,moderate_discount,high,CONSIDER,,55.38,3.0,widening,,1.29
-2026-12-11,SEF,10.82,10.22,-5.55,101000,0.91,332,moderate_discount,high,CONSIDER,,63.33,2.0,narrowing,,0.37
+2026-12-15,SFEF,11.43,9.07,-20.65,500,5.16,1885,deep_discount,medium,IGNORE,maturity:5.2y,71.22,,narrowing,,-4.1
+2026-12-15,SBCF,11.34,9.05,-20.19,500,4.28,1562,deep_discount,medium,IGNORE,maturity:4.3y,57.88,,stable,high_vol,-1.94
+2026-12-15,LVF2,11.41,9.14,-19.89,0,6.72,2454,deep_discount,low,IGNORE,liquidity:low; maturity:6.7y,56.54,,narrowing,,-1.93
+2026-12-15,LUK,11.66,9.6,-17.67,0,3.67,1338,deep_discount,low,IGNORE,liquidity:low,54.62,,widening,,-1.17
+2026-12-15,SFMF,11.3,9.51,-15.84,0,2.89,1055,deep_discount,low,IGNORE,liquidity:low,50.0,,widening,,-2.04
+2026-12-15,RBBF40,10.22,8.9,-12.92,1000,10.92,3985,deep_discount,medium,IGNORE,maturity:10.9y,44.68,,widening,high_vol,0.49
+2026-12-15,GSY,10.23,9.01,-11.93,1800,8.05,2940,deep_discount,medium,IGNORE,maturity:8.1y,54.68,,widening,,0.49
+2026-12-15,RMF2,10.47,9.33,-10.89,0,6.44,2349,deep_discount,low,IGNORE,liquidity:low; maturity:6.4y,58.85,,stable,,0.58
+2026-12-15,MNMF1,10.14,9.08,-10.45,1000,8.02,2926,deep_discount,medium,IGNORE,maturity:8.0y,55.83,,stable,,0.4
+2026-12-15,NIBSF2,9.86,8.85,-10.24,600,4.45,1626,deep_discount,medium,IGNORE,maturity:4.5y,53.14,,stable,high_vol,0.1
+2026-12-15,NIBLSTF,9.56,8.6,-10.04,1200,9.15,3341,deep_discount,medium,IGNORE,maturity:9.2y,39.36,,widening,high_vol,-0.21
+2026-12-15,NIBLGF,10.02,9.05,-9.68,100,6.1,2225,deep_discount,low,IGNORE,liquidity:low; maturity:6.1y,45.26,,stable,high_vol,-0.3
+2026-12-15,NMBHF2,10.09,9.13,-9.51,3100,8.21,2996,deep_discount,high,IGNORE,maturity:8.2y,53.46,,widening,,1.71
+2026-12-15,GBIMESY2,10.26,9.3,-9.36,300,8.59,3137,deep_discount,medium,IGNORE,maturity:8.6y,50.58,,narrowing,,0.88
+2026-12-15,C30MF,10.07,9.19,-8.74,200,6.42,2342,deep_discount,medium,IGNORE,maturity:6.4y,47.88,,widening,,0.6
+2026-12-15,KEF,10.41,9.5,-8.74,1300,4.26,1554,deep_discount,medium,IGNORE,maturity:4.3y,45.77,,widening,,0.1
+2026-12-15,KSY,10.08,9.2,-8.73,150,7.26,2651,deep_discount,low,IGNORE,liquidity:low; maturity:7.3y,48.46,,narrowing,,-0.1
+2026-12-15,NBF3,9.95,9.09,-8.64,7060,4.78,1743,deep_discount,high,IGNORE,maturity:4.8y,49.49,,widening,,-0.6
+2026-12-15,SAGF,10.18,9.31,-8.55,300,6.96,2539,deep_discount,medium,IGNORE,maturity:7.0y,41.22,,widening,,0.39
+2026-12-15,KDBY,11.19,10.29,-8.04,600,5.61,2049,deep_discount,medium,IGNORE,maturity:5.6y,46.09,,stable,,0.09
+2026-12-15,RSY,10.51,9.73,-7.42,4400,8.38,3060,moderate_discount,high,IGNORE,maturity:8.4y,50.77,,narrowing,,-0.1
+2026-12-15,PRSF,13.52,12.62,-6.66,100,5.25,1916,moderate_discount,low,IGNORE,liquidity:low; maturity:5.2y,35.51,,widening,,0.67
+2026-12-15,MMF1,9.74,9.11,-6.47,2698,4.73,1728,moderate_discount,medium,IGNORE,maturity:4.7y,50.38,,narrowing,high_vol,0.0
+2026-12-15,MBLEF,10.39,9.75,-6.16,740,10.29,3755,moderate_discount,medium,IGNORE,maturity:10.3y,47.95,,narrowing,,0.78
+2026-12-15,HLICF,8.63,8.12,-5.91,1100,8.76,3196,moderate_discount,medium,IGNORE,maturity:8.8y,20.77,,widening,high_vol,0.0
+2026-12-15,NBF2,9.73,9.2,-5.45,100,2.46,898,moderate_discount,low,IGNORE,liquidity:low,46.54,,narrowing,,-0.51
+2026-12-15,SIGS3,11.08,10.51,-5.14,300,6.38,2328,moderate_discount,medium,IGNORE,maturity:6.4y,33.53,,widening,,0.82
+2026-12-15,NSIF2,10.75,10.2,-5.12,6069,5.72,2087,moderate_discount,high,IGNORE,maturity:5.7y,54.49,,narrowing,,2.09
+2026-12-15,GIBF1,10.73,10.38,-3.26,0,5.62,2052,small_discount,low,IGNORE,valuation:small_discount; liquidity:low; maturity:5.6y,41.28,,narrowing,,0.47
+2026-12-15,H8020,11.14,11.39,2.24,450,6.8,2482,premium,medium,IGNORE,valuation:premium; maturity:6.8y,28.72,,stable,,0.09
+2026-12-15,NICGF2,9.87,8.75,-11.35,300,3.93,1436,deep_discount,medium,CONSIDER,,46.35,9.0,widening,high_vol,-2.18
+2026-12-15,RMF1,10.22,9.15,-10.47,1800,1.61,586,deep_discount,medium,CONSIDER,,64.17,2.0,stable,high_vol,0.1
+2026-12-15,NICFC,9.94,9.0,-9.46,200,2.5,913,deep_discount,medium,CONSIDER,,53.01,6.0,stable,,-1.29
+2026-12-15,NICBF,10.01,9.14,-8.69,5100,2.7,986,deep_discount,high,CONSIDER,,51.28,7.0,widening,,-0.99
+2026-12-15,NICSF,9.43,8.63,-8.48,9400,1.56,568,deep_discount,high,CONSIDER,,47.05,8.0,widening,high_vol,-0.74
+2026-12-15,SLCF,10.19,9.41,-7.65,6830,1.19,435,moderate_discount,high,CONSIDER,,69.74,1.0,narrowing,,0.89
+2026-12-15,PSF,12.56,11.68,-7.01,2900,1.52,554,moderate_discount,high,CONSIDER,,58.21,5.0,stable,,1.29
+2026-12-15,SEF,10.82,10.1,-6.65,70120,0.9,328,moderate_discount,high,CONSIDER,,58.33,4.0,stable,,0.37
+2026-12-15,SIGS2,10.7,10.09,-5.7,8500,2.7,985,moderate_discount,high,CONSIDER,,61.92,3.0,narrowing,,0.47
