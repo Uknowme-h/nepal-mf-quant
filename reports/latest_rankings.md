@@ -1,6 +1,6 @@
 # Nepal MF Quant — Full Analysis Report
 
-*Generated: 2026-12-15 07:37*
+*Generated: 2026-12-16 04:46*
 
 ## Market Overview
 
@@ -93,7 +93,7 @@
 
 - Symbols checked: 49
 - Symbols with issues: 36
-- NAV data age: median 30 days, max 565 days
+- NAV data age: median 31 days, max 566 days
 
 ## Methodology
 
