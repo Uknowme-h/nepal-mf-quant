@@ -155,7 +155,7 @@ MIT
 | **CONSIDER** | 9 |
 | **IGNORE** | 30 |
 
-> ⚠️ 12 fund(s) have NAV data older than 45 days.
+> ⚠️ 10 fund(s) have NAV data older than 45 days.
 
 ### Discount Distribution
 
@@ -172,10 +172,10 @@ MIT
 | # | Symbol | Name | Discount | NAV | LTP | Maturity | Liquidity | Streak | NAV Δ | Score | Trend |
 |---|--------|------|----------|-----|-----|----------|-----------|--------|-------|-------|-------|
 | 1 | **LUK** | Laxmi Unnati Kosh | -16.81% | 11.66 | 9.70 | 3.7y | high | 2d | -1.17% | 71.4 | → |
-| 2 | **SLCF** | Sanima Large Cap Fun | -7.75% | 10.19 | 9.40 | 1.2y | medium | 5d | 0.89% | 70.3 | ↑ |
-| 3 | **PSF** | Prabhu Select Fund | -5.49% | 12.56 | 11.87 | 1.5y | high | 8d | 1.29% | 62.6 | ↑ |
-| 4 | **SEF** | Siddhartha Equity Fu | -6.38% | 10.82 | 10.13 | 0.9y | high | 4d | 0.37% | 61.4 | ↑ |
-| 5 | **SIGS2** | Siddhartha Investmen | -7.48% | 10.70 | 9.90 | 2.7y | medium | 1d | 0.47% | 60.5 | → |
+| 2 | **SLCF** | Sanima Large Cap Fun | -7.75% | 10.19 | 9.40 | 1.2y | medium | 5d | 0.89% | 70.8 | ↑ |
+| 3 | **PSF** | Prabhu Select Fund | -5.49% | 12.56 | 11.87 | 1.5y | high | 8d | 1.29% | 63.1 | ↑ |
+| 4 | **SEF** | Siddhartha Equity Fu | -6.38% | 10.82 | 10.13 | 0.9y | high | 4d | 0.37% | 61.9 | ↑ |
+| 5 | **SIGS2** | Siddhartha Investmen | -7.48% | 10.70 | 9.90 | 2.7y | medium | 1d | 0.47% | 61.0 | → |
 | 6 | **NICFC** | NIC Asia Flexi Cap F | -7.44% | 9.94 | 9.20 | 2.5y | medium | 5d | -1.29% | 56.9 | ↑ |
 | 7 | **RMF1** | RBB Mutual Fund 1 | -10.47% | 10.22 | 9.15 | 1.6y | medium | 3d | 0.10% | 55.2 | → |
 | 8 | **NICSF** | NIC Asia Select-30 | -6.68% | 9.43 | 8.80 | 1.6y | medium | 5d | -0.74% | 52.8 | ↑ |
@@ -184,8 +184,8 @@ MIT
 ### Top Picks by Composite Score
 
 - **LUK** (Laxmi Unnati Kosh): -16.81% discount, score 71.4
-- **SLCF** (Sanima Large Cap Fund): -7.75% discount, score 70.3
-- **PSF** (Prabhu Select Fund): -5.49% discount, score 62.6
+- **SLCF** (Sanima Large Cap Fund): -7.75% discount, score 70.8
+- **PSF** (Prabhu Select Fund): -5.49% discount, score 63.1
 
 ### Interpretation
 
@@ -194,7 +194,7 @@ CONSIDER = discount ≤ -4% AND liquidity ≠ low AND maturity ≤ 4 years. Fund
 ### Data Status
 
 - Latest price data: 2026-12-18
-- NAV data age: median 34 days
+- NAV data age: median 35 days
 - History depth: 178 trading day(s)
 - Full report: [reports/latest_rankings.md](reports/latest_rankings.md)
 - Metrics CSV: [reports/metrics_table.csv](reports/metrics_table.csv)

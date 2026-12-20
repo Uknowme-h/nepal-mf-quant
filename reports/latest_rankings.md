@@ -1,6 +1,6 @@
 # Nepal MF Quant — Full Analysis Report
 
-*Generated: 2026-12-19 15:30*
+*Generated: 2026-12-20 15:43*
 
 ## Market Overview
 
@@ -15,7 +15,7 @@
 | CONSIDER | 9 |
 | IGNORE | 30 |
 
-> ⚠️ **NAV Staleness Warning**: 12 fund(s) have NAV data older than 45 days. Discount calculations may be less reliable.
+> ⚠️ **NAV Staleness Warning**: 10 fund(s) have NAV data older than 45 days. Discount calculations may be less reliable.
 
 ## Discount Distribution
 
@@ -32,10 +32,10 @@
 | # | Symbol | Name | NAV | LTP | Discount | Maturity | Liquidity | Streak | NAV Δ | Score | Trend | Risk |
 |---|--------|------|-----|-----|----------|----------|-----------|--------|-------|-------|-------|------|
 | 1 | LUK | Laxmi Unnati Kosh | 11.66 | 9.70 | -16.81% | 3.7y | high | 2d | -1.17% | 71.4 | → stable | — |
-| 2 | SLCF | Sanima Large Cap Fund | 10.19 | 9.40 | -7.75% | 1.2y | medium | 5d | 0.89% | 70.3 | ↑ narrowing | — |
-| 3 | PSF | Prabhu Select Fund | 12.56 | 11.87 | -5.49% | 1.5y | high | 8d | 1.29% | 62.6 | ↑ narrowing | — |
-| 4 | SEF | Siddhartha Equity Fund | 10.82 | 10.13 | -6.38% | 0.9y | high | 4d | 0.37% | 61.4 | ↑ narrowing | — |
-| 5 | SIGS2 | Siddhartha Investment Gro | 10.70 | 9.90 | -7.48% | 2.7y | medium | 1d | 0.47% | 60.5 | → stable | — |
+| 2 | SLCF | Sanima Large Cap Fund | 10.19 | 9.40 | -7.75% | 1.2y | medium | 5d | 0.89% | 70.8 | ↑ narrowing | — |
+| 3 | PSF | Prabhu Select Fund | 12.56 | 11.87 | -5.49% | 1.5y | high | 8d | 1.29% | 63.1 | ↑ narrowing | — |
+| 4 | SEF | Siddhartha Equity Fund | 10.82 | 10.13 | -6.38% | 0.9y | high | 4d | 0.37% | 61.9 | ↑ narrowing | — |
+| 5 | SIGS2 | Siddhartha Investment Gro | 10.70 | 9.90 | -7.48% | 2.7y | medium | 1d | 0.47% | 61.0 | → stable | — |
 | 6 | NICFC | NIC Asia Flexi Cap Fund | 9.94 | 9.20 | -7.44% | 2.5y | medium | 5d | -1.29% | 56.9 | ↑ narrowing | — |
 | 7 | RMF1 | RBB Mutual Fund 1 | 10.22 | 9.15 | -10.47% | 1.6y | medium | 3d | 0.10% | 55.2 | → stable | high_vol |
 | 8 | NICSF | NIC Asia Select-30 | 9.43 | 8.80 | -6.68% | 1.6y | medium | 5d | -0.74% | 52.8 | ↑ narrowing | high_vol |
@@ -69,7 +69,7 @@
 | SAGF | -10.12% | maturity:7.0y |
 | RBBF40 | -9.98% | maturity:10.9y |
 | NIBLGF | -9.68% | maturity:6.1y |
-| NMBHF2 | -9.42% | maturity:8.2y |
+| NMBHF2 | -9.68% | maturity:8.2y |
 | NIBLSTF | -9.00% | liquidity:low; maturity:9.2y |
 | NICBF | -8.99% | liquidity:low |
 | KEF | -8.55% | maturity:4.2y |
@@ -80,7 +80,7 @@
 | PRSF | -6.80% | maturity:5.2y |
 | NBF2 | -6.47% | liquidity:low |
 | RSY | -6.09% | maturity:8.4y |
-| NSIF2 | -5.12% | maturity:5.7y |
+| NSIF2 | -5.38% | maturity:5.7y |
 | GIBF1 | -4.94% | maturity:5.6y |
 | MMF1 | -4.62% | maturity:4.7y |
 | SIGS3 | -4.33% | liquidity:low; maturity:6.4y |
@@ -93,7 +93,7 @@
 
 - Symbols checked: 49
 - Symbols with issues: 35
-- NAV data age: median 34 days, max 569 days
+- NAV data age: median 35 days, max 570 days
 
 ## Methodology
 
