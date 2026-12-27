@@ -1,6 +1,6 @@
 # Nepal MF Quant — Full Analysis Report
 
-*Generated: 2026-12-26 16:20*
+*Generated: 2026-12-27 17:01*
 
 ## Market Overview
 
@@ -22,8 +22,8 @@
 | Discount Range | Count | % of Universe |
 |---------------|-------|---------------|
 | < -10% | 12 | 30.8% |
-| -10% to -6% | 18 | 46.2% |
-| -6% to -4% | 6 | 15.4% |
+| -10% to -6% | 17 | 43.6% |
+| -6% to -4% | 7 | 17.9% |
 | -4% to 0% | 2 | 5.1% |
 | ≥ 0% (premium) | 1 | 2.6% |
 
@@ -32,11 +32,11 @@
 | # | Symbol | Name | NAV | LTP | Discount | Maturity | Liquidity | Streak | NAV Δ | Score | Trend | Risk |
 |---|--------|------|-----|-----|----------|----------|-----------|--------|-------|-------|-------|------|
 | 1 | SFMF | Sunrise First Mutual Fund | 11.30 | 9.85 | -12.83% | 2.9y | medium | 1d | -2.04% | 76.8 | ↑ narrowing | — |
-| 2 | RMF1 | RBB Mutual Fund 1 | 10.22 | 9.25 | -9.49% | 1.6y | medium | 5d | 0.10% | 61.5 | ↑ narrowing | high_vol |
-| 3 | SLCF | Sanima Large Cap Fund | 10.19 | 9.22 | -9.52% | 1.2y | medium | 7d | 0.89% | 61.1 | ↓ widening | — |
-| 4 | NBF2 | Nabil Balanced Fund - 2 | 9.73 | 9.25 | -4.93% | 2.4y | high | 2d | -0.51% | 57.7 | ↑ narrowing | — |
-| 5 | PSF | Prabhu Select Fund | 12.56 | 11.75 | -6.45% | 1.5y | medium | 10d | 1.29% | 53.1 | → stable | — |
-| 6 | NICSF | NIC Asia Select-30 | 9.43 | 8.65 | -8.27% | 1.5y | medium | 7d | -0.74% | 49.7 | ↑ narrowing | high_vol |
+| 2 | RMF1 | RBB Mutual Fund 1 | 10.22 | 9.25 | -9.49% | 1.6y | medium | 5d | 0.10% | 61.8 | ↑ narrowing | high_vol |
+| 3 | SLCF | Sanima Large Cap Fund | 10.19 | 9.22 | -9.52% | 1.2y | medium | 7d | 0.89% | 61.4 | ↓ widening | — |
+| 4 | NBF2 | Nabil Balanced Fund - 2 | 9.73 | 9.25 | -4.93% | 2.4y | high | 2d | -0.51% | 58.0 | ↑ narrowing | — |
+| 5 | NICSF | NIC Asia Select-30 | 9.43 | 8.65 | -8.27% | 1.5y | medium | 7d | -0.74% | 49.7 | ↑ narrowing | high_vol |
+| 6 | PSF | Prabhu Select Fund | 12.48 | 11.75 | -5.85% | 1.5y | medium | 10d | -0.64% | 46.5 | ↑ narrowing | — |
 
 ## IGNORE Summary
 
@@ -79,7 +79,7 @@
 | NICBF | -6.69% | liquidity:low |
 | SIGS2 | -6.54% | liquidity:low |
 | RSY | -5.99% | maturity:8.4y |
-| PRSF | -5.70% | maturity:5.2y |
+| PRSF | -5.83% | maturity:5.2y |
 | NSIF2 | -4.92% | maturity:5.7y |
 | KEF | -4.61% | maturity:4.2y |
 | HLICF | -4.52% | maturity:8.7y |
@@ -93,7 +93,7 @@
 
 - Symbols checked: 49
 - Symbols with issues: 26
-- NAV data age: median 41 days, max 576 days
+- NAV data age: median 42 days, max 577 days
 
 ## Methodology
 
