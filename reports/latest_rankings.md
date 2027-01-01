@@ -1,29 +1,29 @@
 # Nepal MF Quant — Full Analysis Report
 
-*Generated: 2026-12-31 17:54*
+*Generated: 2027-01-01 18:11*
 
 ## Market Overview
 
 | Metric | Value |
 |--------|-------|
-| Analysis Date | 2026-12-31 |
+| Analysis Date | 2027-01-01 |
 | Funds Tracked | 39 |
 | At Discount (price < NAV) | 38 |
 | At Premium (price ≥ NAV) | 1 |
-| Deep Discount (≤ -8%) | 25 |
-| Median Discount | -9.49% |
-| CONSIDER | 8 |
-| IGNORE | 31 |
+| Deep Discount (≤ -8%) | 19 |
+| Median Discount | -7.85% |
+| CONSIDER | 9 |
+| IGNORE | 30 |
 
-> ⚠️ **NAV Staleness Warning**: 40 fund(s) have NAV data older than 45 days. Discount calculations may be less reliable.
+> ⚠️ **NAV Staleness Warning**: 16 fund(s) have NAV data older than 45 days. Discount calculations may be less reliable.
 
 ## Discount Distribution
 
 | Discount Range | Count | % of Universe |
 |---------------|-------|---------------|
-| < -10% | 17 | 43.6% |
-| -10% to -6% | 18 | 46.2% |
-| -6% to -4% | 2 | 5.1% |
+| < -10% | 8 | 20.5% |
+| -10% to -6% | 25 | 64.1% |
+| -6% to -4% | 4 | 10.3% |
 | -4% to 0% | 1 | 2.6% |
 | ≥ 0% (premium) | 1 | 2.6% |
 
@@ -31,23 +31,24 @@
 
 | # | Symbol | Name | NAV | LTP | Discount | Maturity | Liquidity | Streak | NAV Δ | Score | Trend | Risk |
 |---|--------|------|-----|-----|----------|----------|-----------|--------|-------|-------|-------|------|
-| 1 | RMF1 | RBB Mutual Fund 1 | 10.22 | 9.07 | -11.25% | 1.6y | medium | 1d | 0.10% | 61.5 | ↓ widening | high_vol |
-| 2 | NICSF | NIC Asia Select-30 | 9.43 | 8.85 | -6.15% | 1.5y | high | 9d | -0.74% | 55.9 | ↑ narrowing | high_vol |
-| 3 | SIGS2 | Siddhartha Investment Gro | 10.70 | 10.05 | -6.07% | 2.6y | medium | 2d | 0.47% | 55.7 | ↑ narrowing | — |
-| 4 | NICFC | NIC Asia Flexi Cap Fund | 9.94 | 9.10 | -8.45% | 2.5y | medium | 1d | -1.29% | 55.5 | → stable | — |
-| 5 | SEF | Siddhartha Equity Fund | 10.82 | 10.00 | -7.58% | 0.8y | high | 2d | 0.37% | 51.7 | ↓ widening | — |
-| 6 | PSF | Prabhu Select Fund | 12.48 | 11.67 | -6.49% | 1.5y | medium | 12d | -0.64% | 50.0 | → stable | — |
-| 7 | NBF2 | Nabil Balanced Fund - 2 | 9.73 | 9.03 | -7.19% | 2.4y | medium | 4d | -0.51% | 49.6 | ↓ widening | — |
-| 8 | NICGF2 | NIC Asia Growth Fund 2 | 9.87 | 8.83 | -10.54% | 3.9y | medium | 2d | -2.18% | 46.4 | ↓ widening | high_vol |
+| 1 | NICBF | NIC ASIA Balanced Fund | 10.01 | 9.10 | -9.09% | 2.6y | high | 1d | -0.99% | 64.6 | ↓ widening | — |
+| 2 | RMF1 | RBB Mutual Fund 1 | 10.03 | 9.15 | -8.77% | 1.6y | high | 2d | -1.86% | 64.4 | → stable | high_vol |
+| 3 | NBF2 | Nabil Balanced Fund - 2 | 9.73 | 9.00 | -7.50% | 2.4y | high | 5d | -0.51% | 60.3 | ↓ widening | — |
+| 4 | SEF | Siddhartha Equity Fund | 10.82 | 10.00 | -7.58% | 0.8y | high | 3d | 0.00% | 59.5 | ↓ widening | — |
+| 5 | NICGF2 | NIC Asia Growth Fund 2 | 9.87 | 8.82 | -10.64% | 3.9y | medium | 3d | -2.18% | 58.5 | → stable | high_vol |
+| 6 | NICFC | NIC Asia Flexi Cap Fund | 9.94 | 9.37 | -5.73% | 2.5y | medium | 2d | -1.29% | 57.6 | ↑ narrowing | — |
+| 7 | PSF | Prabhu Select Fund | 12.48 | 11.69 | -6.33% | 1.5y | high | 13d | -0.64% | 53.7 | ↓ widening | — |
+| 8 | SLCF | Sanima Large Cap Fund | 9.94 | 9.16 | -7.85% | 1.1y | medium | 1d | -2.45% | 50.8 | ↓ widening | — |
+| 9 | NICSF | NIC Asia Select-30 | 9.23 | 8.61 | -6.72% | 1.5y | medium | 10d | -2.12% | 42.0 | ↓ widening | high_vol |
 
 ## IGNORE Summary
 
-*31 funds are flagged IGNORE. Top reasons:*
+*30 funds are flagged IGNORE. Top reasons:*
 
 | Gate Failed | Count |
 |-------------|-------|
 | maturity | 27 |
-| liquidity | 10 |
+| liquidity | 9 |
 | valuation | 2 |
 
 <details>
@@ -55,45 +56,44 @@
 
 | Symbol | Discount | Reason |
 |--------|----------|--------|
-| LVF2 | -20.68% | liquidity:low; maturity:6.7y |
-| SFEF | -20.38% | maturity:5.1y |
-| SBCF | -20.19% | maturity:4.2y |
-| LUK | -16.81% | liquidity:low |
+| SFEF | -21.26% | liquidity:low; maturity:5.1y |
+| SBCF | -20.46% | maturity:4.2y |
+| LVF2 | -18.93% | maturity:6.7y |
+| LUK | -17.67% | liquidity:low |
 | SFMF | -15.31% | liquidity:low |
-| GBIMESY2 | -13.16% | liquidity:low; maturity:8.6y |
-| MNMF1 | -12.03% | maturity:8.0y |
-| RMF2 | -12.03% | maturity:6.4y |
-| RBBF40 | -11.94% | maturity:10.9y |
-| C30MF | -11.52% | maturity:6.4y |
-| GSY | -10.95% | maturity:8.0y |
-| NIBSF2 | -10.75% | maturity:4.4y |
-| KDBY | -10.37% | maturity:5.6y |
-| NIBLGF | -10.08% | maturity:6.0y |
-| NIBLSTF | -10.04% | maturity:9.1y |
-| KSY | -9.72% | liquidity:low; maturity:7.2y |
-| SAGF | -9.63% | liquidity:low; maturity:6.9y |
-| NMBHF2 | -9.49% | maturity:8.2y |
-| RSY | -9.42% | maturity:8.3y |
-| SLCF | -9.22% | liquidity:low |
-| NBF3 | -8.94% | maturity:4.7y |
-| NICBF | -8.19% | liquidity:low |
-| MBLEF | -7.89% | liquidity:low; maturity:10.2y |
-| KEF | -7.78% | maturity:4.2y |
-| MMF1 | -7.60% | maturity:4.7y |
-| GIBF1 | -6.90% | maturity:5.6y |
-| PRSF | -6.57% | liquidity:low; maturity:5.2y |
-| HLICF | -5.68% | maturity:8.7y |
+| KSY | -12.40% | liquidity:low; maturity:7.2y |
+| NBF3 | -10.05% | maturity:4.7y |
+| RSY | -9.75% | maturity:8.3y |
+| NIBSF2 | -9.74% | liquidity:low; maturity:4.4y |
+| RBBF40 | -9.73% | maturity:10.9y |
+| GSY | -9.64% | maturity:8.0y |
+| SAGF | -9.63% | maturity:6.9y |
+| MNMF1 | -9.18% | maturity:8.0y |
+| RMF2 | -8.99% | liquidity:low; maturity:6.4y |
+| GBIMESY2 | -8.48% | maturity:8.6y |
+| MMF1 | -8.30% | maturity:4.7y |
+| NIBLGF | -7.71% | maturity:6.0y |
+| C30MF | -7.69% | maturity:6.4y |
+| NMBHF2 | -7.41% | maturity:8.2y |
+| NIBLSTF | -7.20% | maturity:9.1y |
+| KEF | -6.94% | maturity:4.2y |
+| KDBY | -6.51% | maturity:5.6y |
+| GIBF1 | -6.46% | liquidity:low; maturity:5.6y |
+| PRSF | -6.20% | maturity:5.2y |
+| MBLEF | -6.16% | maturity:10.2y |
+| SIGS2 | -5.81% | liquidity:low |
 | NSIF2 | -5.38% | maturity:5.7y |
-| SIGS3 | -3.79% | valuation:small_discount; maturity:6.3y |
-| H8020 | 3.68% | valuation:premium; maturity:6.8y |
+| HLICF | -4.30% | liquidity:low; maturity:8.7y |
+| SIGS3 | -2.81% | valuation:small_discount; maturity:6.3y |
+| H8020 | 5.63% | valuation:premium; maturity:6.8y |
 
 </details>
 
 ## Data Quality
 
 - Symbols checked: 49
-- Symbols with issues: 45
-- NAV data age: median 46 days, max 581 days
+- Symbols with issues: 34
+- NAV data age: median 17 days, max 582 days
 
 ## Methodology
 
